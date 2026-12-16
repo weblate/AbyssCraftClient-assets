@@ -1,0 +1,20 @@
+{
+  "abysscraft.disconnect.anticheatverifyfail": "Xác minh chống gian lận không thành công, vui lòng đảm bảo bạn đã cài đặt ClientGuard",
+  "abysscraft.disconnect.serverversionmismatch": "Vui lòng đảm bảo kết nối với máy chủ AbyssCraft và cập nhật mod AbyssCraftClient.\n Máy chủ: %s Máy khách: %s",
+  "abysscraft.inGameHud.MiningFoundOre": "Bạn đã tìm thấy một mạch máu ẩn!",
+  "abysscraft.inGameHud.MiningModeOff": "Chế độ khai thác: Tắt",
+  "abysscraft.inGameHud.MiningModeOn": "Chế độ khai thác: Bật",
+  "abysscraft.inGameHud.OutOfBorder": "Nơi này chứa đầy những lời nguyền khủng khiếp, hãy quay về nơi an toàn ngay lập tức",
+  "abysscraft.inGameHud.bossBar.Stamina": "Sự bền bỉ",
+  "abysscraft.inGameHud.fast_travel": "%s di chuyển nhanh",
+  "abysscraft.inGameHud.fast_travel.description": "Chỉ có sẵn ở những địa điểm thích hợp",
+  "abysscraft.inGameHud.lagNotice": "Do máy chủ không phản hồi: %.1fs",
+  "abysscraft.region.edge_of_the_abyss.description": "Khối 0-1510",
+  "abysscraft.region.edge_of_the_abyss.name": "Bên bờ vực thẳm",
+  "abysscraft.region.forest_of_temptation.description": "các khối 1510-2580",
+  "abysscraft.region.forest_of_temptation.name": "Rừng Cám Dỗ",
+  "abysscraft.region.great_fault.description": "2580–4020 khối",
+  "abysscraft.region.great_fault.name": "Đứt gãy lớn",
+  "abysscraft.region.orth.description": "Thành phố của Hố Lớn",
+  "abysscraft.region.orth.location.central_orth": "Trung tâm Orth"
+}
